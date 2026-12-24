@@ -1,0 +1,13 @@
+{
+  "name": "wealth101",
+  "displayName": "Wealth 101",
+  "description": "Find quotes and tools about money, investing and mindset on wealth101.net, get a quote for the day, or draft an X post from a quote",
+  "author": {
+    "name": "wealthagram",
+    "url": "https://www.wealthagram.com"
+  },
+  "homepage": "https://www.wealth101.net/mcp/info",
+  "version": "1.0.0",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.wealth101.net/privacy"
+}

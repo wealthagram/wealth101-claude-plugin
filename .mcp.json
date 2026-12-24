@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "wealth101": { "type": "http", "url": "https://www.wealth101.net/mcp" }
+  }
+}
